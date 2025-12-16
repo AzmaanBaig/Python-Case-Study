@@ -1,0 +1,4 @@
+emp_id,name,dept,balances
+E001,John Doe,IT,"{'Annual': 12, 'Sick': 7, 'Casual': 5}"
+E002,Sara Khan,HR,"{'Annual': 10, 'Sick': 5, 'Casual': 4}"
+E003,Rohan Mehta,Finance,"{'Annual': 8, 'Sick': 6, 'Casual': 3}"

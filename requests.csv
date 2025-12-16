@@ -1,0 +1,2 @@
+req_id,emp_id,leave_type,start,end,reason,attachment,status,manager_comment
+LR1001,E001,Annual,2025-02-10,2025-02-12,Family wedding,,pending,
